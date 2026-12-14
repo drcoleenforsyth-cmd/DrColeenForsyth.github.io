@@ -1,0 +1,114 @@
+:root{
+  --dungeon:#1d2a30; --dungeon-2:#27373e;
+  --paper:#e8ebe3; --paper-2:#dce1d6;
+  --ink:#1c2a2f; --ink-soft:#44565b;
+  --wax:#9b2c3a; --brass:#b3862f; --verdigris:#2f6f69;
+  --display:"Almendra",Georgia,"Times New Roman",serif;
+  --body:"Alegreya Sans","Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--dungeon);color:var(--ink);font:400 1.125rem/1.55 var(--body);padding:clamp(.75rem,3vw,2.5rem)}
+a{color:var(--wax)}
+:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
+.sheet{max-width:1080px;margin:0 auto;background:var(--paper);border:2px solid var(--brass);outline:6px solid var(--dungeon-2);outline-offset:-10px;padding:clamp(1.25rem,4vw,3rem)}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.1;margin:0}
+h1{font-size:clamp(2.4rem,7vw,4.5rem);letter-spacing:.01em}
+h2{font-size:1.7rem;margin-bottom:.75rem;padding-bottom:.35rem;border-bottom:2px solid var(--brass)}
+h3{font-size:1.25rem}
+p{margin:0 0 .8rem;max-width:62ch}
+
+/* Hero: the character header */
+.hero{display:grid;gap:1.5rem;grid-template-columns:1fr;padding-bottom:1.75rem;border-bottom:2px solid var(--ink)}
+.name small{display:block;font:500 1.1rem var(--body);color:var(--ink-soft);margin-top:.5rem}
+.traits{display:grid;grid-template-columns:repeat(2,1fr);gap:.5rem 1.25rem;margin:0}
+.traits div{border-bottom:1px solid var(--ink-soft);padding-bottom:.2rem}
+.traits dt{font-size:.9rem;color:var(--ink-soft)}
+.traits dd{margin:0;font-weight:700}
+.tagline{font-size:1.3rem;max-width:44ch;margin-top:1rem}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;margin-top:1.25rem}
+.btn{font:700 1.05rem var(--body);background:var(--wax);color:#fff;border:0;padding:.7rem 1.2rem;cursor:pointer;text-decoration:none;border-radius:2px}
+.btn:hover{background:#7f2230}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+#roll{display:inline-flex;align-items:center;gap:.6rem}
+.d20{display:inline-grid;place-items:center;width:2.4rem;height:2.4rem;background:var(--brass);color:var(--ink);font:700 1rem var(--display);clip-path:polygon(50% 0,95% 25%,95% 75%,50% 100%,5% 75%,5% 25%)}
+.d20.spin{animation:spin .6s ease-out}
+@keyframes spin{from{transform:rotate(-360deg) scale(.6)}to{transform:none}}
+#rollmsg{margin:0;min-height:1.5em;font-style:italic;color:var(--ink-soft)}
+
+/* Body layout */
+.grid{display:grid;gap:2rem;margin-top:2rem;grid-template-columns:1fr}
+@media(min-width:860px){
+  .hero{grid-template-columns:1.6fr 1fr;align-items:end}
+  .grid{grid-template-columns:300px 1fr}
+}
+.abilities{display:grid;gap:.75rem}
+.ability{display:grid;grid-template-columns:3.2rem 1fr;gap:.75rem;align-items:center;border:2px solid var(--ink);padding:.6rem .75rem;background:var(--paper-2)}
+.ability .glyph{font:700 1.5rem var(--display);width:3.2rem;height:3.2rem;display:grid;place-items:center;border:2px solid var(--wax);border-radius:50%;color:var(--wax);background:var(--paper)}
+.ability b{display:block;font-family:var(--display);font-size:1.1rem}
+.ability span{font-size:.98rem;color:var(--ink-soft);line-height:1.3;display:block}
+section{margin-bottom:2rem}
+
+/* Quest log */
+.quests{display:grid;gap:.75rem}
+details{border:2px solid var(--ink);border-left-width:10px;background:var(--paper-2);padding:.7rem 1rem}
+details.escape{border-left-color:var(--wax)}
+details.quiz{border-left-color:var(--brass)}
+details.cards{border-left-color:var(--verdigris)}
+details.research{border-left-color:var(--ink)}
+summary{cursor:pointer;font:700 1.2rem var(--display);list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;font-family:var(--body);color:var(--wax)}
+details[open] summary::after{content:"\2212"}
+.kind{display:block;font:500 .95rem var(--body);color:var(--ink-soft);margin-top:.15rem}
+details p{margin-top:.7rem}
+.key{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;font-size:.95rem;color:var(--ink-soft);margin:0 0 1rem}
+.key i{display:inline-block;width:.9rem;height:.9rem;margin-right:.35rem;vertical-align:-.1rem}
+
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;padding:0;list-style:none;margin:0}
+.tags li{border:1.5px solid var(--ink);padding:.15rem .7rem;background:var(--paper)}
+.lore li{margin-bottom:.45rem}
+.lore{padding-left:1.1rem;margin:0}
+footer{margin-top:2rem;padding-top:1.25rem;border-top:2px solid var(--ink);display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:space-between;font-size:1rem;color:var(--ink-soft)}
+@media(prefers-reduced-motion:reduce){.d20.spin{animation:none}html{scroll-behavior:auto}}
+
+/* Shared nav and inner pages */
+.nav{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;margin:0 0 1.75rem;padding-bottom:.75rem;border-bottom:1px solid var(--ink-soft);font-weight:700}
+.nav a{color:var(--ink);text-decoration:none;padding:.2rem 0;border-bottom:3px solid transparent}
+.nav a:hover,.nav a[aria-current]{border-bottom-color:var(--wax)}
+.page-title{font-size:clamp(2.1rem,5.5vw,3.4rem);margin-bottom:.6rem}
+.lede{font-size:1.25rem;max-width:56ch;margin-bottom:2rem}
+.quest{border:2px solid var(--ink);border-left-width:10px;background:var(--paper-2);padding:1rem 1.25rem;margin-bottom:1.1rem}
+.quest.escape{border-left-color:var(--wax)}.quest.quiz{border-left-color:var(--brass)}.quest.cards{border-left-color:var(--verdigris)}.quest.workshop{border-left-color:var(--ink)}
+.quest p{margin-bottom:0}
+.facts{display:grid;grid-template-columns:8rem 1fr;gap:.35rem 1rem;margin:.8rem 0 0}
+.facts dt{font-weight:700;color:var(--ink-soft)}.facts dd{margin:0}
+@media(max-width:560px){.facts{grid-template-columns:1fr}.facts dd{margin-bottom:.4rem}}
+.todo{background:#f1e2a8;padding:0 .3rem}
+.timeline{list-style:none;padding:0;margin:0 0 2rem;border-left:3px solid var(--brass)}
+.timeline li{position:relative;padding:0 0 1.75rem 1.6rem}
+.timeline li::before{content:"";position:absolute;left:-.7rem;top:.4rem;width:1rem;height:1rem;background:var(--wax);transform:rotate(45deg)}
+.when{color:var(--ink-soft);font-size:.98rem;margin-bottom:.2rem}
+.timeline ul,.plain{margin:.4rem 0 0;padding-left:1.1rem}
+.loot{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-bottom:2rem}
+.loot div{border:2px solid var(--ink);background:var(--paper-2);padding:1rem 1.1rem}
+.loot b{display:block;font:700 1.35rem/1.2 var(--display);margin-bottom:.35rem}
+.loot span{color:var(--ink-soft);font-size:1rem;line-height:1.35;display:block}
+.skillgrid{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.skillgrid h3{margin-bottom:.4rem}
+
+
+/* About page */
+.about{display:grid;gap:2rem;grid-template-columns:1fr;margin-bottom:2rem}
+@media(min-width:860px){.about{grid-template-columns:260px 1fr}}
+.portrait{aspect-ratio:3/4;max-width:260px;border:2px solid var(--brass);outline:4px solid var(--dungeon-2);outline-offset:-8px;background:var(--paper-2);display:grid;place-items:center;text-align:center;padding:1.5rem;color:var(--ink-soft);font-family:var(--display);font-size:1.2rem}
+.portrait .todo{font-family:var(--body);font-size:.95rem;display:block;margin-top:.5rem}
+
+/* Tavern Tales */
+.tales{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin-bottom:2rem}
+.tale{margin:0;border:2px solid var(--ink);background:var(--paper-2);padding:1.25rem 1.4rem;display:flex;flex-direction:column;justify-content:space-between;gap:1rem}
+.tale blockquote{margin:0;font-size:1.2rem;line-height:1.5;padding-left:1rem;border-left:4px solid var(--wax)}
+.tale blockquote p{margin:0}
+.tale figcaption{font-size:1rem;color:var(--ink-soft)}
+.tale figcaption b{display:block;color:var(--ink);font-family:var(--display);font-size:1.15rem}
+.quest-tag{display:inline-block;margin-top:.5rem;border:1.5px solid var(--ink);padding:.1rem .6rem;background:var(--paper);color:var(--ink);font-size:.95rem}

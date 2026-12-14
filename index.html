@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr Coleen Forsyth | Learning Design, Gamification and Policy</title>
+<meta name="description" content="Portfolio and virtual CV of Dr Coleen Forsyth, EdD: gamified learning, workshop design, and employment programme research and policy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Almendra:wght@400;700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="sheet">
+  <nav class="nav" aria-label="Main"><a href="index.html" aria-current="page">Character sheet</a><a href="about.html">About me</a><a href="quests.html">Quests</a><a href="campaign.html">Campaign history</a><a href="hoard.html">Hoard</a><a href="tavern.html">Tavern Tales</a></nav>
+
+  <header class="hero">
+    <div class="name">
+      <h1>Dr Coleen Forsyth</h1>
+      <small>EdD, MSc Cognitive Neuroscience and Neuropsychology</small>
+      <p class="tagline">I turn dry, high-stakes training into games people actually want to play, and back every design with research.</p>
+      <div class="cta">
+        <a class="btn" href="quests.html">Open the quest log</a>
+        <button class="btn alt" id="roll" type="button" aria-describedby="rollmsg"><span class="d20" id="die" aria-hidden="true">20</span>Roll to get in touch</button>
+      </div>
+      <p id="rollmsg" role="status"></p>
+    </div>
+    <dl class="traits">
+      <div><dt>Class</dt><dd>Learning Designer</dd></div>
+      <div><dt>Subclass</dt><dd>Gamification</dd></div>
+      <div><dt>Level</dt><dd>Senior Process Specialist</dd></div>
+      <div><dt>Guild</dt><dd>Maximus UK</dd></div>
+      <div><dt>Role in party</dt><dd>Research and Policy Lead</dd></div>
+      <div><dt>Home base</dt><dd>London</dd></div>
+    </dl>
+  </header>
+
+  <div class="grid">
+    <aside aria-label="Core abilities">
+      <h2>Abilities</h2>
+      <div class="abilities">
+        <div class="ability"><div class="glyph">G</div><div><b>Gamification</b><span>Escape rooms, quiz games and card games built around real learning goals.</span></div></div>
+        <div class="ability"><div class="glyph">R</div><div><b>Research and policy</b><span>Evidence-led work across UK employment programmes.</span></div></div>
+        <div class="ability"><div class="glyph">N</div><div><b>Learning science</b><span>Cognitive neuroscience informs how sessions are paced and structured.</span></div></div>
+        <div class="ability"><div class="glyph">F</div><div><b>Facilitation</b><span>Full facilitator guides so any trainer can run the game well.</span></div></div>
+        <div class="ability"><div class="glyph">M</div><div><b>Mentoring</b><span>Ten doctoral candidates guided through successful defences.</span></div></div>
+        <div class="ability"><div class="glyph">A</div><div><b>Accessibility</b><span>Board member of MaxAbility, Maximus UK's accessibility network.</span></div></div>
+      </div>
+    </aside>
+
+    <div>
+      <section id="quests" aria-labelledby="qh">
+        <h2 id="qh">Quest log</h2>
+        <p class="key" aria-hidden="true">
+          <span><i style="background:var(--wax)"></i>Escape room</span>
+          <span><i style="background:var(--brass)"></i>Quiz game</span>
+          <span><i style="background:var(--verdigris)"></i>Card game</span>
+          <span><i style="background:var(--ink)"></i>Research</span>
+        </p>
+        <div class="quests">
+          <details class="escape">
+            <summary>The Burnout Trap<span class="kind">Escape room, ages 18 to 24</span></summary>
+            <p>A workplace health and self-advocacy workshop. Players solve puzzles to escape a deteriorating job, learning to spot burnout and ask for support. Includes a complete facilitator guide.</p>
+          </details>
+          <details class="quiz">
+            <summary>Advocacy Jeopardy<span class="kind">Quiz game, ages 18 to 24</span></summary>
+            <p>A Jeopardy-style game that rehearses how to speak up about health needs at work. Includes a complete facilitator guide.</p>
+          </details>
+          <details class="escape">
+            <summary>The Profile Clean-Up<span class="kind">Digital footprint escape room</span></summary>
+            <p>Part of a professional branding workshop covering LinkedIn, CVs and social media. Players find and fix what a recruiter would find.</p>
+          </details>
+          <details class="quiz">
+            <summary>Would a Recruiter Hire You?<span class="kind">Quiz game</span></summary>
+            <p>Teams judge real-world CV and profile scenarios from the employer's side of the table.</p>
+          </details>
+          <details class="cards">
+            <summary>Read the Room<span class="kind">Job fair scenario card game</span></summary>
+            <p>Scenario cards that practise approaching employers, standing out and following up at job fairs.</p>
+          </details>
+          <details class="research">
+            <summary>Gamification of leadership training<span class="kind">Published research paper</span></summary>
+            <p>Peer-reviewed work on applying game mechanics to leadership development. [Add title, journal and link.]</p>
+          </details>
+        </div>
+      </section>
+
+      <section aria-labelledby="bh">
+        <h2 id="bh">Backstory</h2>
+        <p>I ran an independent gamification and business consultancy in the US for around eight years before moving to London. Today I lead research and policy on UK government employment programmes and design the learning that sits beside them.</p>
+        <ul class="lore">
+          <li>EdD in Educational Leadership, specialising in gamification and game-based learning</li>
+          <li>MSc Cognitive Neuroscience and Neuropsychology, Birkbeck</li>
+          <li>Master's in Human Services, and a BS in Psychology</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="eh">
+        <h2 id="eh">Programmes worked on</h2>
+        <ul class="tags">
+          <li>Restart</li><li>Connect to Work</li><li>CALM</li><li>HAAS</li>
+        </ul>
+      </section>
+    </div>
+  </div>
+
+  <footer>
+    <span>Looking for a learning designer who plays by the rules and rewrites them well?</span>
+    <span><a href="mailto:you@example.com">you@example.com</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/your-profile">LinkedIn</a></span>
+  </footer>
+</main>
+
+<script>
+(function(){
+  var btn=document.getElementById('roll'),die=document.getElementById('die'),msg=document.getElementById('rollmsg');
+  var lines={
+    low:"Critical fumble. I'll still reply, with a good story.",
+    mid:"A solid roll. Say hello.",
+    high:"Excellent roll. Let's talk."
+  };
+  btn.addEventListener('click',function(){
+    var n=Math.floor(Math.random()*20)+1;
+    die.textContent=n;
+    die.classList.remove('spin');void die.offsetWidth;die.classList.add('spin');
+    var text=n===20?"Natural 20. Email me and I'll reply fast.":n===1?lines.low:n>12?lines.high:lines.mid;
+    msg.innerHTML=text+' <a href="mailto:you@example.com">Send a message</a>';
+  });
+})();
+</script>
+</body>
+</html>
